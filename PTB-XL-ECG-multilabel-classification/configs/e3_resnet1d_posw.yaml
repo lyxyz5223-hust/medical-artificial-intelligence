@@ -1,0 +1,24 @@
+# E3 -- ResNet1D + positive class weighting (neg/pos per label, train-only).
+# Isolates the effect of handling class imbalance.
+name: resnet1d_posw
+model: resnet1d
+experiment_id: E3
+
+data_root: data/ptb_xl_1.0.3
+drop_unlabelled: true
+
+epochs: 30
+batch_size: 128
+lr: 0.001
+weight_decay: 0.01
+scheduler: onecycle
+warmup_pct: 0.1
+early_stop_patience: 8
+
+use_pos_weight: true
+use_augmentation: false
+
+num_workers: 0
+seed: 42
+device: auto
+output_dir: outputs

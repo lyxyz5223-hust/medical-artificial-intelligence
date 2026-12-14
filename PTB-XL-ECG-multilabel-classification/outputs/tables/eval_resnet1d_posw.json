@@ -1,0 +1,72 @@
+{
+  "name": "resnet1d_posw",
+  "checkpoint": "E:\\hust\\2026秋\\医学人工智能\\PTB-XL-ECG-multilabel-classification\\outputs\\checkpoints\\resnet1d_posw_best.pt",
+  "best_epoch": 8,
+  "thresholds": {
+    "per_label": [
+      0.44,
+      0.51,
+      0.69,
+      0.78,
+      0.78
+    ],
+    "global": 0.69
+  },
+  "val": {
+    "macro_auroc": 0.9236479259377219,
+    "macro_auprc": 0.8061575246078609,
+    "macro_precision": 0.7102069598927792,
+    "macro_recall": 0.7804967145603622,
+    "macro_f1": 0.7429040458782123,
+    "micro_auroc": 0.9289198609577887,
+    "micro_auprc": 0.8415584559814318,
+    "micro_precision": 0.7375932533246837,
+    "micro_recall": 0.8162239770279971,
+    "micro_f1": 0.7749190662804566,
+    "n_samples": 2146
+  },
+  "test": {
+    "per_label": {
+      "macro_auroc": 0.9210388192595623,
+      "macro_auprc": 0.807296986705401,
+      "macro_precision": 0.7077333361138751,
+      "macro_recall": 0.7705799943191379,
+      "macro_f1": 0.7364811688282332,
+      "micro_auroc": 0.92775078619225,
+      "micro_auprc": 0.8415936097950623,
+      "micro_precision": 0.7373901724698991,
+      "micro_recall": 0.8116045845272206,
+      "micro_f1": 0.7727195225916453,
+      "n_samples": 2158
+    },
+    "global": {
+      "macro_auroc": 0.9210388192595623,
+      "macro_auprc": 0.807296986705401,
+      "macro_precision": 0.7017319134326134,
+      "macro_recall": 0.746045215657106,
+      "macro_f1": 0.7189458671563166,
+      "micro_auroc": 0.92775078619225,
+      "micro_auprc": 0.8415936097950623,
+      "micro_precision": 0.7344768439108061,
+      "micro_recall": 0.7668338108882522,
+      "micro_f1": 0.7503066409672332,
+      "n_samples": 2158
+    },
+    "fixed_0.5": {
+      "macro_auroc": 0.9210388192595623,
+      "macro_auprc": 0.807296986705401,
+      "macro_precision": 0.6270916307360891,
+      "macro_recall": 0.8473112374799422,
+      "macro_f1": 0.7126416881885513,
+      "micro_auroc": 0.92775078619225,
+      "micro_auprc": 0.8415936097950623,
+      "micro_precision": 0.6552194058326519,
+      "micro_recall": 0.8610315186246418,
+      "micro_f1": 0.7441572511995047,
+      "n_samples": 2158
+    }
+  },
+  "n_test": 2158,
+  "n_val": 2146,
+  "params_m": 1.479
+}

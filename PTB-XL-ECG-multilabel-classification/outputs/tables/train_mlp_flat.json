@@ -1,0 +1,24 @@
+{
+  "experiment_id": "E5",
+  "name": "mlp_flat",
+  "model": "mlp_flat",
+  "use_pos_weight": false,
+  "use_augmentation": false,
+  "label_smoothing": 0.0,
+  "batch_size": 128,
+  "lr": 0.0005,
+  "epochs_run": 12,
+  "params_m": 6.279,
+  "best_epoch": 4,
+  "train_seconds": 90.3,
+  "val_macro_auroc": 0.7750444133668501,
+  "val_macro_auprc": 0.5229459738811585,
+  "val_macro_f1_at_0.5": 0.45819920174124923,
+  "val_micro_auroc": 0.8057085392796236,
+  "checkpoint": "E:\\hust\\2026秋\\医学人工智能\\PTB-XL-ECG-multilabel-classification\\outputs\\checkpoints\\mlp_flat_best.pt",
+  "splits": {
+    "train": 17084,
+    "val": 2146,
+    "test": 2158
+  }
+}

@@ -1,0 +1,30 @@
+# E2 -- ResNet1D + data augmentation (time shift, noise, amplitude scaling,
+# lead dropout).  Identical to E1 except use_augmentation.
+name: resnet1d_aug
+model: resnet1d
+experiment_id: E2
+
+data_root: data/ptb_xl_1.0.3
+drop_unlabelled: true
+
+epochs: 30
+batch_size: 128
+lr: 0.001
+weight_decay: 0.01
+scheduler: onecycle
+warmup_pct: 0.1
+early_stop_patience: 8
+
+use_pos_weight: false
+use_augmentation: true
+aug_time_shift: 100
+aug_noise_min: 0.005
+aug_noise_max: 0.02
+aug_scale_min: 0.9
+aug_scale_max: 1.1
+aug_lead_dropout: 0.05
+
+num_workers: 0
+seed: 42
+device: auto
+output_dir: outputs

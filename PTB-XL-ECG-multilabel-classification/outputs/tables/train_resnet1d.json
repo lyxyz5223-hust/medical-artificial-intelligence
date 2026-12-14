@@ -1,0 +1,24 @@
+{
+  "experiment_id": "E1",
+  "name": "resnet1d",
+  "model": "resnet1d",
+  "use_pos_weight": false,
+  "use_augmentation": false,
+  "label_smoothing": 0.0,
+  "batch_size": 128,
+  "lr": 0.001,
+  "epochs_run": 20,
+  "params_m": 1.479,
+  "best_epoch": 12,
+  "train_seconds": 166.6,
+  "val_macro_auroc": 0.9247378528291957,
+  "val_macro_auprc": 0.8137179151219918,
+  "val_macro_f1_at_0.5": 0.7378630644985548,
+  "val_micro_auroc": 0.9353680402082343,
+  "checkpoint": "E:\\hust\\2026秋\\医学人工智能\\PTB-XL-ECG-multilabel-classification\\outputs\\checkpoints\\resnet1d_best.pt",
+  "splits": {
+    "train": 17084,
+    "val": 2146,
+    "test": 2158
+  }
+}

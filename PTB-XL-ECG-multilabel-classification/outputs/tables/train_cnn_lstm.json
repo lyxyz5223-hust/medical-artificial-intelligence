@@ -1,0 +1,24 @@
+{
+  "experiment_id": "E4",
+  "name": "cnn_lstm",
+  "model": "cnn_lstm",
+  "use_pos_weight": false,
+  "use_augmentation": false,
+  "label_smoothing": 0.0,
+  "batch_size": 128,
+  "lr": 0.001,
+  "epochs_run": 20,
+  "params_m": 0.797,
+  "best_epoch": 12,
+  "train_seconds": 265.1,
+  "val_macro_auroc": 0.9306443564895748,
+  "val_macro_auprc": 0.8232031427708831,
+  "val_macro_f1_at_0.5": 0.7153337955083653,
+  "val_micro_auroc": 0.9325218877801468,
+  "checkpoint": "E:\\hust\\2026秋\\医学人工智能\\PTB-XL-ECG-multilabel-classification\\outputs\\checkpoints\\cnn_lstm_best.pt",
+  "splits": {
+    "train": 17084,
+    "val": 2146,
+    "test": 2158
+  }
+}

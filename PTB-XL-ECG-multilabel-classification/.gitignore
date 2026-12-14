@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# 原始 PTB-XL 数据与下载临时文件（课程要求不得上传）
+data/
+
+# 大体积派生缓存、模型权重（可用 scripts/ 重新生成）
+outputs/cache/
+outputs/checkpoints/
+outputs/tables/preds_test_*.npz
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

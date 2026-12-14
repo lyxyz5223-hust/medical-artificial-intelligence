@@ -1,0 +1,23 @@
+# E4 -- architectural comparison: CNN + BiLSTM with attention pooling.
+name: cnn_lstm
+model: cnn_lstm
+experiment_id: E4
+
+data_root: data/ptb_xl_1.0.3
+drop_unlabelled: true
+
+epochs: 30
+batch_size: 128
+lr: 0.001
+weight_decay: 0.01
+scheduler: onecycle
+warmup_pct: 0.1
+early_stop_patience: 8
+
+use_pos_weight: false
+use_augmentation: false
+
+num_workers: 0
+seed: 42
+device: auto
+output_dir: outputs

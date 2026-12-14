@@ -1,0 +1,84 @@
+{
+  "n_records": 21388,
+  "n_patients": 18617,
+  "n_labels_total": 27765,
+  "mean_labels_per_record": 1.298157811164856,
+  "n_multi_label": 5144,
+  "multi_label_rate": 0.24050869646530765,
+  "n_single_label": 16244,
+  "n_zero_label": 0,
+  "label_stats": [
+    {
+      "label": "NORM",
+      "description": "正常心电图 (Normal ECG)",
+      "positives": 9514,
+      "negatives": 11874,
+      "positive_rate": 0.4448288760052366,
+      "neg_pos_ratio": 1.248055497162077
+    },
+    {
+      "label": "MI",
+      "description": "心肌梗死 (Myocardial Infarction)",
+      "positives": 5469,
+      "negatives": 15919,
+      "positive_rate": 0.2557041331587806,
+      "neg_pos_ratio": 2.910769793380874
+    },
+    {
+      "label": "STTC",
+      "description": "ST/T 改变 (ST-T Change)",
+      "positives": 5235,
+      "negatives": 16153,
+      "positive_rate": 0.24476341873948007,
+      "neg_pos_ratio": 3.085577841451767
+    },
+    {
+      "label": "CD",
+      "description": "传导异常 (Conduction Disturbance)",
+      "positives": 4898,
+      "negatives": 16490,
+      "positive_rate": 0.22900691976809426,
+      "neg_pos_ratio": 3.366680277664353
+    },
+    {
+      "label": "HYP",
+      "description": "肥厚相关异常 (Hypertrophy)",
+      "positives": 2649,
+      "negatives": 18739,
+      "positive_rate": 0.12385449784926127,
+      "neg_pos_ratio": 7.073990184975463
+    }
+  ],
+  "cardinality_hist": {
+    "0": 0,
+    "1": 16244,
+    "2": 4068,
+    "3": 919,
+    "4": 157,
+    "5": 0
+  },
+  "signal_shape": [
+    12,
+    1000
+  ],
+  "sampling_rate_hz": 100,
+  "duration_s": 10.0,
+  "leads": [
+    "I",
+    "II",
+    "III",
+    "aVR",
+    "aVL",
+    "aVF",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6"
+  ],
+  "n_folds": 10,
+  "patients_crossing_folds": 0,
+  "age_mean": 62.60875257153544,
+  "male_rate": 0.48050308584252854
+}

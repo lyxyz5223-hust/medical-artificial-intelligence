@@ -1,0 +1,364 @@
+{
+  "models": [
+    {
+      "name": "cnn_lstm",
+      "checkpoint": "E:\\hust\\2026秋\\医学人工智能\\PTB-XL-ECG-multilabel-classification\\outputs\\checkpoints\\cnn_lstm_best.pt",
+      "best_epoch": 12,
+      "thresholds": {
+        "per_label": [
+          0.35,
+          0.58,
+          0.19,
+          0.7,
+          0.12
+        ],
+        "global": 0.34
+      },
+      "val": {
+        "macro_auroc": 0.9306443564895748,
+        "macro_auprc": 0.8232031427708831,
+        "macro_precision": 0.7202032010410238,
+        "macro_recall": 0.8035656873493867,
+        "macro_f1": 0.7563653689966643,
+        "micro_auroc": 0.9325218877801468,
+        "micro_auprc": 0.8514082731409148,
+        "micro_precision": 0.7444120505344995,
+        "micro_recall": 0.8248384781048098,
+        "micro_f1": 0.7825642772007492,
+        "n_samples": 2146
+      },
+      "test": {
+        "per_label": {
+          "macro_auroc": 0.9253568017042934,
+          "macro_auprc": 0.8212574317550485,
+          "macro_precision": 0.7174806509374402,
+          "macro_recall": 0.7889974853106688,
+          "macro_f1": 0.7473932677789387,
+          "micro_auroc": 0.9305481142850183,
+          "micro_auprc": 0.847198688793969,
+          "micro_precision": 0.7446043165467626,
+          "micro_recall": 0.8155444126074498,
+          "micro_f1": 0.7784615384615384,
+          "n_samples": 2158
+        },
+        "global": {
+          "macro_auroc": 0.9253568017042934,
+          "macro_auprc": 0.8212574317550485,
+          "macro_precision": 0.7123609896678642,
+          "macro_recall": 0.7703703265853071,
+          "macro_f1": 0.7293102877089408,
+          "micro_auroc": 0.9305481142850183,
+          "micro_auprc": 0.847198688793969,
+          "micro_precision": 0.7161189358372457,
+          "micro_recall": 0.8194842406876791,
+          "micro_f1": 0.76432269918156,
+          "n_samples": 2158
+        },
+        "fixed_0.5": {
+          "macro_auroc": 0.9253568017042934,
+          "macro_auprc": 0.8212574317550485,
+          "macro_precision": 0.7753825980071367,
+          "macro_recall": 0.7003649121109494,
+          "macro_f1": 0.7211337683368008,
+          "micro_auroc": 0.9305481142850183,
+          "micro_auprc": 0.847198688793969,
+          "micro_precision": 0.7738970588235294,
+          "micro_recall": 0.7539398280802292,
+          "micro_f1": 0.7637880986937591,
+          "n_samples": 2158
+        }
+      },
+      "n_test": 2158,
+      "n_val": 2146,
+      "params_m": 0.797
+    },
+    {
+      "name": "mlp_flat",
+      "checkpoint": "E:\\hust\\2026秋\\医学人工智能\\PTB-XL-ECG-multilabel-classification\\outputs\\checkpoints\\mlp_flat_best.pt",
+      "best_epoch": 4,
+      "thresholds": {
+        "per_label": [
+          0.34,
+          0.3,
+          0.24,
+          0.38,
+          0.24
+        ],
+        "global": 0.3
+      },
+      "val": {
+        "macro_auroc": 0.7750444133668501,
+        "macro_auprc": 0.5229459738811585,
+        "macro_precision": 0.46481302334377617,
+        "macro_recall": 0.6894561554173182,
+        "macro_f1": 0.5508697273490638,
+        "micro_auroc": 0.8057085392796236,
+        "micro_auprc": 0.6066108754743933,
+        "micro_precision": 0.4932789246279405,
+        "micro_recall": 0.7376166547020818,
+        "micro_f1": 0.5911967779056386,
+        "n_samples": 2146
+      },
+      "test": {
+        "per_label": {
+          "macro_auroc": 0.7590521068728633,
+          "macro_auprc": 0.5129949018391421,
+          "macro_precision": 0.433500032068672,
+          "macro_recall": 0.6626749079339784,
+          "macro_f1": 0.5199304048804986,
+          "micro_auroc": 0.7930191940893534,
+          "micro_auprc": 0.594481585771577,
+          "micro_precision": 0.46547674964772195,
+          "micro_recall": 0.7098853868194842,
+          "micro_f1": 0.5622695035460993,
+          "n_samples": 2158
+        },
+        "global": {
+          "macro_auroc": 0.7590521068728633,
+          "macro_auprc": 0.5129949018391421,
+          "macro_precision": 0.4335695123142096,
+          "macro_recall": 0.6412011605367043,
+          "macro_f1": 0.5170988225929316,
+          "micro_auroc": 0.7930191940893534,
+          "micro_auprc": 0.594481585771577,
+          "micro_precision": 0.4724770642201835,
+          "micro_recall": 0.7009312320916905,
+          "micro_f1": 0.5644649552927603,
+          "n_samples": 2158
+        },
+        "fixed_0.5": {
+          "macro_auroc": 0.7590521068728633,
+          "macro_auprc": 0.5129949018391421,
+          "macro_precision": 0.5545951490933365,
+          "macro_recall": 0.3959386742514326,
+          "macro_f1": 0.44670297835532236,
+          "micro_auroc": 0.7930191940893534,
+          "micro_auprc": 0.594481585771577,
+          "micro_precision": 0.6099585062240664,
+          "micro_recall": 0.47385386819484243,
+          "micro_f1": 0.5333602096351542,
+          "n_samples": 2158
+        }
+      },
+      "n_test": 2158,
+      "n_val": 2146,
+      "params_m": 6.279
+    },
+    {
+      "name": "resnet1d_aug",
+      "checkpoint": "E:\\hust\\2026秋\\医学人工智能\\PTB-XL-ECG-multilabel-classification\\outputs\\checkpoints\\resnet1d_aug_best.pt",
+      "best_epoch": 22,
+      "thresholds": {
+        "per_label": [
+          0.49,
+          0.19,
+          0.51,
+          0.5,
+          0.3
+        ],
+        "global": 0.3
+      },
+      "val": {
+        "macro_auroc": 0.9283355471309207,
+        "macro_auprc": 0.8143850020592038,
+        "macro_precision": 0.7372473095699156,
+        "macro_recall": 0.7720039142696796,
+        "macro_f1": 0.7528917151157225,
+        "micro_auroc": 0.9377179425034826,
+        "micro_auprc": 0.8576530663487171,
+        "micro_precision": 0.7635933806146572,
+        "micro_recall": 0.8115577889447236,
+        "micro_f1": 0.7868453105968332,
+        "n_samples": 2146
+      },
+      "test": {
+        "per_label": {
+          "macro_auroc": 0.9248436716928984,
+          "macro_auprc": 0.8159504067109251,
+          "macro_precision": 0.7249470551481302,
+          "macro_recall": 0.767146774351891,
+          "macro_f1": 0.7436831661081503,
+          "micro_auroc": 0.9353201033066288,
+          "micro_auprc": 0.8566550600152251,
+          "micro_precision": 0.7492537313432835,
+          "micro_recall": 0.8090974212034384,
+          "micro_f1": 0.7780265197175822,
+          "n_samples": 2158
+        },
+        "global": {
+          "macro_auroc": 0.9248436716928984,
+          "macro_auprc": 0.8159504067109251,
+          "macro_precision": 0.7040020929319006,
+          "macro_recall": 0.7800498774229312,
+          "macro_f1": 0.7376141186575642,
+          "micro_auroc": 0.9353201033066288,
+          "micro_auprc": 0.8566550600152251,
+          "micro_precision": 0.726010101010101,
+          "micro_recall": 0.8237822349570201,
+          "micro_f1": 0.7718120805369127,
+          "n_samples": 2158
+        },
+        "fixed_0.5": {
+          "macro_auroc": 0.9248436716928984,
+          "macro_auprc": 0.8159504067109251,
+          "macro_precision": 0.7690028224938052,
+          "macro_recall": 0.7151526832058028,
+          "macro_f1": 0.7353283067738492,
+          "micro_auroc": 0.9353201033066288,
+          "micro_auprc": 0.8566550600152251,
+          "micro_precision": 0.7813868613138686,
+          "micro_recall": 0.7668338108882522,
+          "micro_f1": 0.7740419378163413,
+          "n_samples": 2158
+        }
+      },
+      "n_test": 2158,
+      "n_val": 2146,
+      "params_m": 1.479
+    },
+    {
+      "name": "resnet1d",
+      "checkpoint": "E:\\hust\\2026秋\\医学人工智能\\PTB-XL-ECG-multilabel-classification\\outputs\\checkpoints\\resnet1d_best.pt",
+      "best_epoch": 12,
+      "thresholds": {
+        "per_label": [
+          0.59,
+          0.44,
+          0.34,
+          0.4,
+          0.42
+        ],
+        "global": 0.4
+      },
+      "val": {
+        "macro_auroc": 0.9247378528291957,
+        "macro_auprc": 0.8137179151219918,
+        "macro_precision": 0.7496140284051533,
+        "macro_recall": 0.7604803189352303,
+        "macro_f1": 0.7530291256441509,
+        "micro_auroc": 0.9353680402082343,
+        "micro_auprc": 0.8529099766369074,
+        "micro_precision": 0.7696044413601666,
+        "micro_recall": 0.7961234745154343,
+        "micro_f1": 0.7826393789696542,
+        "n_samples": 2146
+      },
+      "test": {
+        "per_label": {
+          "macro_auroc": 0.9206379289145549,
+          "macro_auprc": 0.8116160143951964,
+          "macro_precision": 0.744319563370988,
+          "macro_recall": 0.7509363646965814,
+          "macro_f1": 0.7451580105307513,
+          "micro_auroc": 0.9325339035331899,
+          "micro_auprc": 0.8491076670699146,
+          "micro_precision": 0.762993762993763,
+          "micro_recall": 0.7886819484240688,
+          "micro_f1": 0.7756252201479394,
+          "n_samples": 2158
+        },
+        "global": {
+          "macro_auroc": 0.9206379289145549,
+          "macro_auprc": 0.8116160143951964,
+          "macro_precision": 0.7367119076406236,
+          "macro_recall": 0.75815252850256,
+          "macro_f1": 0.7446063753925676,
+          "micro_auroc": 0.9325339035331899,
+          "micro_auprc": 0.8491076670699146,
+          "micro_precision": 0.7514295324587958,
+          "micro_recall": 0.8001432664756447,
+          "micro_f1": 0.7750216825672159,
+          "n_samples": 2158
+        },
+        "fixed_0.5": {
+          "macro_auroc": 0.9206379289145549,
+          "macro_auprc": 0.8116160143951964,
+          "macro_precision": 0.7647957441777795,
+          "macro_recall": 0.7106984740801014,
+          "macro_f1": 0.7327910165941722,
+          "micro_auroc": 0.9325339035331899,
+          "micro_auprc": 0.8491076670699146,
+          "micro_precision": 0.7784299339691856,
+          "micro_recall": 0.7600286532951289,
+          "micro_f1": 0.7691192461036608,
+          "n_samples": 2158
+        }
+      },
+      "n_test": 2158,
+      "n_val": 2146,
+      "params_m": 1.479
+    },
+    {
+      "name": "resnet1d_posw",
+      "checkpoint": "E:\\hust\\2026秋\\医学人工智能\\PTB-XL-ECG-multilabel-classification\\outputs\\checkpoints\\resnet1d_posw_best.pt",
+      "best_epoch": 8,
+      "thresholds": {
+        "per_label": [
+          0.44,
+          0.51,
+          0.69,
+          0.78,
+          0.78
+        ],
+        "global": 0.69
+      },
+      "val": {
+        "macro_auroc": 0.9236479259377219,
+        "macro_auprc": 0.8061575246078609,
+        "macro_precision": 0.7102069598927792,
+        "macro_recall": 0.7804967145603622,
+        "macro_f1": 0.7429040458782123,
+        "micro_auroc": 0.9289198609577887,
+        "micro_auprc": 0.8415584559814318,
+        "micro_precision": 0.7375932533246837,
+        "micro_recall": 0.8162239770279971,
+        "micro_f1": 0.7749190662804566,
+        "n_samples": 2146
+      },
+      "test": {
+        "per_label": {
+          "macro_auroc": 0.9210388192595623,
+          "macro_auprc": 0.807296986705401,
+          "macro_precision": 0.7077333361138751,
+          "macro_recall": 0.7705799943191379,
+          "macro_f1": 0.7364811688282332,
+          "micro_auroc": 0.92775078619225,
+          "micro_auprc": 0.8415936097950623,
+          "micro_precision": 0.7373901724698991,
+          "micro_recall": 0.8116045845272206,
+          "micro_f1": 0.7727195225916453,
+          "n_samples": 2158
+        },
+        "global": {
+          "macro_auroc": 0.9210388192595623,
+          "macro_auprc": 0.807296986705401,
+          "macro_precision": 0.7017319134326134,
+          "macro_recall": 0.746045215657106,
+          "macro_f1": 0.7189458671563166,
+          "micro_auroc": 0.92775078619225,
+          "micro_auprc": 0.8415936097950623,
+          "micro_precision": 0.7344768439108061,
+          "micro_recall": 0.7668338108882522,
+          "micro_f1": 0.7503066409672332,
+          "n_samples": 2158
+        },
+        "fixed_0.5": {
+          "macro_auroc": 0.9210388192595623,
+          "macro_auprc": 0.807296986705401,
+          "macro_precision": 0.6270916307360891,
+          "macro_recall": 0.8473112374799422,
+          "macro_f1": 0.7126416881885513,
+          "micro_auroc": 0.92775078619225,
+          "micro_auprc": 0.8415936097950623,
+          "micro_precision": 0.6552194058326519,
+          "micro_recall": 0.8610315186246418,
+          "micro_f1": 0.7441572511995047,
+          "n_samples": 2158
+        }
+      },
+      "n_test": 2158,
+      "n_val": 2146,
+      "params_m": 1.479
+    }
+  ]
+}

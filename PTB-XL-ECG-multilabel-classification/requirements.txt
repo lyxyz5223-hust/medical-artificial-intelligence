@@ -1,0 +1,12 @@
+# Core
+numpy==2.0.2
+pandas==3.0.3
+scikit-learn==1.10.0
+scipy==1.18.1
+torch==2.5.1
+PyYAML==6.0.2
+python-docx
+python-pptx
+
+# Tests
+pytest==9.2.0
