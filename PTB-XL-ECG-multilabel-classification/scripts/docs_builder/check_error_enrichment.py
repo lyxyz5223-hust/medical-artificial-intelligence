@@ -13,7 +13,7 @@ conflict record : the reference label excludes MI, but the cardiologist's free
                   the text the model is right, so this is a *suspected* label
                   error rather than a model error.
 
-Run:  python scripts/check_error_enrichment.py
+Run:  python scripts/docs_builder/check_error_enrichment.py
 """
 
 from __future__ import annotations
@@ -26,7 +26,7 @@ from pathlib import Path
 import pandas as pd
 import numpy as np
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data" / "ptb_xl_1.0.3"
 SUPER = ("NORM", "MI", "STTC", "CD", "HYP")
 INFARCT = re.compile(r"infarkt|infarction|\bimi\b|\basmi\b", re.IGNORECASE)

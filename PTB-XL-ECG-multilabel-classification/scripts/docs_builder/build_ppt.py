@@ -1,7 +1,7 @@
 """Build ``02_汇报PPT.pptx`` (16:9, 10 slides) from the measured artefacts.
 
 Every number here is transcribed from ``outputs/tables/`` — the same source
-``scripts/build_report.py`` reads, so the deck cannot drift from the report.
+``scripts/docs_builder/build_report.py`` reads, so the deck cannot drift from the report.
 """
 
 from __future__ import annotations
@@ -14,7 +14,7 @@ from pptx.enum.shapes import MSO_SHAPE
 from pptx.enum.text import MSO_ANCHOR, PP_ALIGN
 from pptx.util import Emu, Inches, Pt
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 FIG = ROOT / "outputs" / "figures"
 OUT = ROOT / "docs" / "02_汇报PPT.pptx"
 

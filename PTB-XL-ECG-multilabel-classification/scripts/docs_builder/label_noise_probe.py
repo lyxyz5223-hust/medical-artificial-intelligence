@@ -6,7 +6,7 @@ The report's error-analysis chapter leans on a handful of cases where the model
 before blaming the model it is worth measuring how common that mismatch is on
 the test fold itself.
 
-Run:  python scripts/label_noise_probe.py
+Run:  python scripts/docs_builder/label_noise_probe.py
 """
 
 from __future__ import annotations
@@ -18,7 +18,7 @@ from pathlib import Path
 
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data" / "ptb_xl_1.0.3"
 SUPER = ("NORM", "MI", "STTC", "CD", "HYP")
 

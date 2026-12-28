@@ -16,7 +16,7 @@ import pandas as pd
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 TAB = ROOT / "outputs" / "tables"
 LOG = ROOT / "outputs" / "logs"
 LABELS = ["NORM", "MI", "STTC", "CD", "HYP"]

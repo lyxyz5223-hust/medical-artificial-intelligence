@@ -243,13 +243,13 @@ python -m pytest tests -q
 ### 8.6 生成报告与 PPT
 
 ```bash
-python scripts/build_report.py      # -> docs/01_实验报告.docx
-python scripts/build_ppt.py         # -> docs/02_汇报PPT.pptx
+python scripts/docs_builder/build_report.py      # -> docs/01_实验报告.docx
+python scripts/docs_builder/build_ppt.py         # -> docs/02_汇报PPT.pptx
 ```
 
 两个脚本不含任何手抄数字：正文中的每个值都从 `outputs/tables/` 与 `outputs/figures/` 读出，
-因此报告/PPT 与代码产物不会漂移。`scripts/label_noise_probe.py` 与
-`scripts/check_error_enrichment.py` 分别产生 §7 中的标签噪声基线与富集统计。
+因此报告/PPT 与代码产物不会漂移。`scripts/docs_builder/label_noise_probe.py` 与
+`scripts/docs_builder/check_error_enrichment.py` 分别产生 §7 中的标签噪声基线与富集统计。
 
 ---
 
@@ -303,11 +303,12 @@ python scripts/build_ppt.py         # -> docs/02_汇报PPT.pptx
 │   ├── download_data.py      # 断点续传下载
 │   ├── fetch_ptbxl_parallel.py
 │   ├── check_encoding.py     # 元数据编码排查
-│   ├── collect_facts.py      # 汇总所有实测数字
-│   ├── label_noise_probe.py  # 测试集标签噪声基线统计
-│   ├── check_error_enrichment.py  # 高置信假阳性中的标签冲突富集
-│   ├── build_report.py       # 生成 docs/01_实验报告.docx
-│   └── build_ppt.py          # 生成 docs/02_汇报PPT.pptx
+│   └── docs_builder/         # 报告/PPT 生成与事实统计（与训练无关）
+│       ├── collect_facts.py      # 汇总所有实测数字
+│       ├── label_noise_probe.py  # 测试集标签噪声基线统计
+│       ├── check_error_enrichment.py  # 高置信假阳性中的标签冲突富集
+│       ├── build_report.py       # 生成 docs/01_实验报告.docx
+│       └── build_ppt.py          # 生成 docs/02_汇报PPT.pptx
 ├── tests/                    # 60 个单元测试
 ├── docs/
 │   ├── 设计方案.md
